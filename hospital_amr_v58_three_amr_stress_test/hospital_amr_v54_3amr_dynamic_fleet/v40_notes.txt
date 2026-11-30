@@ -1,0 +1,18 @@
+V40: Pair-exclusive Lead/Lag failover and dynamic AMR avoidance.
+
+Pair behavior:
+- A robot is the normal Lead.
+- Its B/Lag robot remains standby while the Lead is navigating, delivered, returning, or ready.
+- After the Lead reaches home and enters CHARGING at the 82% preventive service threshold, the Lag may take the next queued job.
+- The Lead is not dispatched again until the Lag has completed and returned.
+- This gives one active robot per pair while demonstrating N+1 coverage.
+
+Dynamic avoidance:
+- Each AMR reads the live Supervisor pose of the other five AMRs.
+- Hard 0.90 m clearance prevents penetration.
+- A 1.05 m path-clearance zone plus deterministic priority makes lower-priority AMRs wait at crossings.
+- Static A* still handles walls/furniture; live AMRs are treated as dynamic obstacles with stop-and-wait behavior.
+
+Telemetry:
+- State-file writes retry on Windows file-lock races and fall back to direct writing.
+- World geometry is unchanged; only DEF labels were added to AMR nodes so Supervisor pose lookup is possible.

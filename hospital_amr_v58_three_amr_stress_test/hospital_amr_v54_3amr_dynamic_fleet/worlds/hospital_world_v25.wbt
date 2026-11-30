@@ -1,0 +1,1114 @@
+#VRML_SIM R2025a utf8
+
+WorldInfo {
+  basicTimeStep 16
+}
+Viewpoint {
+  fieldOfView 0.95
+  orientation 4.673918768729023e-15 1 -6.184191210498693e-15 1.2000000000000277
+  position -17.83603661793595 -2.249690396229954 36.93203293440185
+}
+Background {
+  skyColor [
+    0.8 0.86 0.92
+  ]
+}
+DirectionalLight {
+  intensity 1.2
+  castShadows TRUE
+}
+Solid {
+  translation 0 0 -0.15
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.92 0.93 0.95
+        roughness 0.8
+      }
+      geometry Box {
+        size 22 30 0.3
+      }
+    }
+  ]
+  name "Floor"
+  boundingObject Box {
+    size 22 30 0.3
+  }
+}
+Solid {
+  translation 10.85 0 1.5
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.72 0.76 0.8
+        roughness 0.8
+      }
+      geometry Box {
+        size 0.3 30 3
+      }
+    }
+  ]
+  name "North"
+  boundingObject Box {
+    size 0.3 30 3
+  }
+}
+Solid {
+  translation -10.85 0 1.5
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.72 0.76 0.8
+        roughness 0.8
+      }
+      geometry Box {
+        size 0.3 30 3
+      }
+    }
+  ]
+  name "South"
+  boundingObject Box {
+    size 0.3 30 3
+  }
+}
+Solid {
+  translation 0 -14.85 1.5
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.72 0.76 0.8
+        roughness 0.8
+      }
+      geometry Box {
+        size 22 0.3 3
+      }
+    }
+  ]
+  name "West"
+  boundingObject Box {
+    size 22 0.3 3
+  }
+}
+Solid {
+  translation 0 14.85 1.5
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.72 0.76 0.8
+        roughness 0.8
+      }
+      geometry Box {
+        size 22 0.3 3
+      }
+    }
+  ]
+  name "East"
+  boundingObject Box {
+    size 22 0.3 3
+  }
+}
+Pose {
+  translation 0 0 -0.02
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.98 0.98 0.99
+      }
+      geometry Box {
+        size 3 28.5 0.08
+      }
+    }
+  ]
+}
+Pose {
+  translation -6 0 -0.02
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.98 0.98 0.99
+      }
+      geometry Box {
+        size 3 28.5 0.08
+      }
+    }
+  ]
+}
+Solid {
+  translation 9 -9 1.5
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.72 0.76 0.8
+        roughness 0.8
+      }
+      geometry Box {
+        size 0.25 8 3
+      }
+    }
+  ]
+  name "ICU_Back"
+  boundingObject Box {
+    size 0.25 8 3
+  }
+}
+Solid {
+  translation 5.5 -13 1.5
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.72 0.76 0.8
+        roughness 0.8
+      }
+      geometry Box {
+        size 7 0.25 3
+      }
+    }
+  ]
+  name "ICU_Left"
+  boundingObject Box {
+    size 7 0.25 3
+  }
+}
+Solid {
+  translation 5.5 -5 1.5
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.72 0.76 0.8
+        roughness 0.8
+      }
+      geometry Box {
+        size 7 0.25 3
+      }
+    }
+  ]
+  name "ICU_Right"
+  boundingObject Box {
+    size 7 0.25 3
+  }
+}
+Solid {
+  translation 2 -11.7 1.5
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.72 0.76 0.8
+        roughness 0.8
+      }
+      geometry Box {
+        size 0.22 2.6 3
+      }
+    }
+  ]
+  name "ICU_SouthL"
+  boundingObject Box {
+    size 0.22 2.6 3
+  }
+}
+Solid {
+  translation 2 -6.3 1.5
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.72 0.76 0.8
+        roughness 0.8
+      }
+      geometry Box {
+        size 0.22 2.6 3
+      }
+    }
+  ]
+  name "ICU_SouthR"
+  boundingObject Box {
+    size 0.22 2.6 3
+  }
+}
+Solid {
+  translation 2 -9 2.65
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.72 0.76 0.8
+        roughness 0.8
+      }
+      geometry Box {
+        size 0.22 2.8 0.65
+      }
+    }
+  ]
+  name "ICU_PortalTop"
+  boundingObject Box {
+    size 0.22 2.8 0.65
+  }
+}
+Solid {
+  translation 9 0 1.5
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.72 0.76 0.8
+        roughness 0.8
+      }
+      geometry Box {
+        size 0.25 8 3
+      }
+    }
+  ]
+  name "WARD_Back"
+  boundingObject Box {
+    size 0.25 8 3
+  }
+}
+Solid {
+  translation 5.5 -4 1.5
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.72 0.76 0.8
+        roughness 0.8
+      }
+      geometry Box {
+        size 7 0.25 3
+      }
+    }
+  ]
+  name "WARD_Left"
+  boundingObject Box {
+    size 7 0.25 3
+  }
+}
+Solid {
+  translation 5.5 4 1.5
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.72 0.76 0.8
+        roughness 0.8
+      }
+      geometry Box {
+        size 7 0.25 3
+      }
+    }
+  ]
+  name "WARD_Right"
+  boundingObject Box {
+    size 7 0.25 3
+  }
+}
+Solid {
+  translation 2 -2.7 1.5
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.72 0.76 0.8
+        roughness 0.8
+      }
+      geometry Box {
+        size 0.22 2.6 3
+      }
+    }
+  ]
+  name "WARD_SouthL"
+  boundingObject Box {
+    size 0.22 2.6 3
+  }
+}
+Solid {
+  translation 2 2.7 1.5
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.72 0.76 0.8
+        roughness 0.8
+      }
+      geometry Box {
+        size 0.22 2.6 3
+      }
+    }
+  ]
+  name "WARD_SouthR"
+  boundingObject Box {
+    size 0.22 2.6 3
+  }
+}
+Solid {
+  translation 2 0 2.65
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.72 0.76 0.8
+        roughness 0.8
+      }
+      geometry Box {
+        size 0.22 2.8 0.65
+      }
+    }
+  ]
+  name "WARD_PortalTop"
+  boundingObject Box {
+    size 0.22 2.8 0.65
+  }
+}
+Solid {
+  translation 9 9 1.5
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.72 0.76 0.8
+        roughness 0.8
+      }
+      geometry Box {
+        size 0.25 8 3
+      }
+    }
+  ]
+  name "PATH_Back"
+  boundingObject Box {
+    size 0.25 8 3
+  }
+}
+Solid {
+  translation 5.5 5 1.5
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.72 0.76 0.8
+        roughness 0.8
+      }
+      geometry Box {
+        size 7 0.25 3
+      }
+    }
+  ]
+  name "PATH_Left"
+  boundingObject Box {
+    size 7 0.25 3
+  }
+}
+Solid {
+  translation 5.5 13 1.5
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.72 0.76 0.8
+        roughness 0.8
+      }
+      geometry Box {
+        size 7 0.25 3
+      }
+    }
+  ]
+  name "PATH_Right"
+  boundingObject Box {
+    size 7 0.25 3
+  }
+}
+Solid {
+  translation 2 6.3 1.5
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.72 0.76 0.8
+        roughness 0.8
+      }
+      geometry Box {
+        size 0.22 2.6 3
+      }
+    }
+  ]
+  name "PATH_SouthL"
+  boundingObject Box {
+    size 0.22 2.6 3
+  }
+}
+Solid {
+  translation 2 11.7 1.5
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.72 0.76 0.8
+        roughness 0.8
+      }
+      geometry Box {
+        size 0.22 2.6 3
+      }
+    }
+  ]
+  name "PATH_SouthR"
+  boundingObject Box {
+    size 0.22 2.6 3
+  }
+}
+Solid {
+  translation 2 9 2.65
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.72 0.76 0.8
+        roughness 0.8
+      }
+      geometry Box {
+        size 0.22 2.8 0.65
+      }
+    }
+  ]
+  name "PATH_PortalTop"
+  boundingObject Box {
+    size 0.22 2.8 0.65
+  }
+}
+Solid {
+  translation -4.6 11 1.5
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.72 0.76 0.8
+        roughness 0.8
+      }
+      geometry Box {
+        size 0.24 7.5 3
+      }
+    }
+  ]
+  name "DepotTop"
+  boundingObject Box {
+    size 0.24 7.5 3
+  }
+}
+Solid {
+  translation -6.7 14.2 1.5
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.72 0.76 0.8
+        roughness 0.8
+      }
+      geometry Box {
+        size 6.4 0.24 3
+      }
+    }
+  ]
+  name "DepotEast"
+  boundingObject Box {
+    size 6.4 0.24 3
+  }
+}
+Solid {
+  translation -10 11 1.5
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.72 0.76 0.8
+        roughness 0.8
+      }
+      geometry Box {
+        size 0.24 7.5 3
+      }
+    }
+  ]
+  name "DepotSouth"
+  boundingObject Box {
+    size 0.24 7.5 3
+  }
+}
+Solid {
+  translation -9.25 7.2 1.5
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.72 0.76 0.8
+        roughness 0.8
+      }
+      geometry Box {
+        size 1.5 0.24 3
+      }
+    }
+  ]
+  name "DepotWestLower"
+  boundingObject Box {
+    size 1.5 0.24 3
+  }
+}
+Pose {
+  translation -8.2 10 0.015
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.82 0.08 0.08
+      }
+      geometry Box {
+        size 1 1.5 0.04
+      }
+    }
+  ]
+}
+Pose {
+  translation -6.9 10 0.015
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.06 0.35 0.85
+      }
+      geometry Box {
+        size 1 1.5 0.04
+      }
+    }
+  ]
+}
+Pose {
+  translation -5.6 10 0.015
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.08 0.62 0.22
+      }
+      geometry Box {
+        size 1 1.5 0.04
+      }
+    }
+  ]
+}
+Pose {
+  translation -5.9 8.5 0.015
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.95 0.72 0.1
+      }
+      geometry Box {
+        size 1.5 1.8 0.04
+      }
+    }
+  ]
+}
+Pose {
+  translation 2.45 -9 0.06
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.92 0.15 0.15
+        roughness 0.6
+      }
+      geometry Box {
+        size 0.55 2.4 0.05
+      }
+    }
+  ]
+}
+Pose {
+  translation 2.45 0 0.06
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.15 0.35 0.92
+        roughness 0.6
+      }
+      geometry Box {
+        size 0.55 2.4 0.05
+      }
+    }
+  ]
+}
+Pose {
+  translation 2.45 9 0.06
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.15 0.72 0.28
+        roughness 0.6
+      }
+      geometry Box {
+        size 0.55 2.4 0.05
+      }
+    }
+  ]
+}
+Pose {
+  translation -4.25 8 0.08
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.18 0.18 0.18
+        roughness 0.6
+      }
+      geometry Box {
+        size 0.35 5 0.05
+      }
+    }
+  ]
+}
+Pose {
+  translation -5 7.6 0.08
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.95 0.68 0.08
+        roughness 0.6
+      }
+      geometry Box {
+        size 0.28 2.2 0.05
+      }
+    }
+  ]
+}
+Pose {
+  translation 8.2 -11 0.08
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.92 0.15 0.15
+        roughness 0.6
+      }
+      geometry Box {
+        size 0.35 2.8 0.05
+      }
+    }
+  ]
+}
+Pose {
+  translation 8.2 -3 0.08
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.15 0.35 0.92
+        roughness 0.6
+      }
+      geometry Box {
+        size 0.35 2.8 0.05
+      }
+    }
+  ]
+}
+Pose {
+  translation 8.2 6 0.08
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.15 0.72 0.28
+        roughness 0.6
+      }
+      geometry Box {
+        size 0.35 2.8 0.05
+      }
+    }
+  ]
+}
+Solid {
+  translation -2.07 -4.81 0.45
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.95 0.35 0.06
+        roughness 0.8
+      }
+      geometry Box {
+        size 0.8 1 0.9
+      }
+    }
+  ]
+  name "HOSPITAL_CART"
+  boundingObject Box {
+    size 0.8 1 0.9
+  }
+}
+Solid {
+  translation -6.43 -1.58 0.45
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.95 0.35 0.06
+        roughness 0.8
+      }
+      geometry Box {
+        size 0.8 1 0.9
+      }
+    }
+  ]
+  name "WardCart"
+  boundingObject Box {
+    size 0.8 1 0.9
+  }
+}
+Solid {
+  translation 6.99 -6.72 0.45
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.55 0.38 0.22
+        roughness 0.8
+      }
+      geometry Box {
+        size 0.75 1.5 0.9
+      }
+    }
+  ]
+  name "ICU_Bed1"
+  boundingObject Box {
+    size 0.75 1.5 0.9
+  }
+}
+Solid {
+  translation 5 -8.84 0.45
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.55 0.38 0.22
+        roughness 0.8
+      }
+      geometry Box {
+        size 0.75 1.5 0.9
+      }
+    }
+  ]
+  name "ICU_Bed2"
+  boundingObject Box {
+    size 0.75 1.5 0.9
+  }
+}
+Solid {
+  translation 8.04 -6.75 0.45
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.55 0.38 0.22
+        roughness 0.8
+      }
+      geometry Box {
+        size 0.75 1.5 0.9
+      }
+    }
+  ]
+  name "ICU_Bed3"
+  boundingObject Box {
+    size 0.75 1.5 0.9
+  }
+}
+Solid {
+  translation 3.73 -2.67 0.45
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.55 0.38 0.22
+        roughness 0.8
+      }
+      geometry Box {
+        size 0.75 1.5 0.9
+      }
+    }
+  ]
+  name "Ward_Bed1"
+  boundingObject Box {
+    size 0.75 1.5 0.9
+  }
+}
+Solid {
+  translation 5.12 -2.67 0.45
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.55 0.38 0.22
+        roughness 0.8
+      }
+      geometry Box {
+        size 0.75 1.5 0.9
+      }
+    }
+  ]
+  name "Ward_Bed1(1)"
+  boundingObject Box {
+    size 0.75 1.5 0.9
+  }
+}
+Solid {
+  translation 5 2.13 0.45
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.55 0.38 0.22
+        roughness 0.8
+      }
+      geometry Box {
+        size 0.75 1.5 0.9
+      }
+    }
+  ]
+  name "Ward_Bed2"
+  boundingObject Box {
+    size 0.75 1.5 0.9
+  }
+}
+Solid {
+  translation 6.56 2.12 0.45
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.55 0.38 0.22
+        roughness 0.8
+      }
+      geometry Box {
+        size 0.75 1.5 0.9
+      }
+    }
+  ]
+  name "Ward_Bed3"
+  boundingObject Box {
+    size 0.75 1.5 0.9
+  }
+}
+Solid {
+  translation 5.3 10 0.45
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.55 0.38 0.22
+        roughness 0.8
+      }
+      geometry Box {
+        size 0.75 1.5 0.9
+      }
+    }
+  ]
+  name "Path_Table"
+  boundingObject Box {
+    size 0.75 1.5 0.9
+  }
+}
+Solid {
+  translation 7 6.32 0.45
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.55 0.38 0.22
+        roughness 0.8
+      }
+      geometry Box {
+        size 0.75 1.5 0.9
+      }
+    }
+  ]
+  name "Path_Cabinet"
+  boundingObject Box {
+    size 0.75 1.5 0.9
+  }
+}
+DEF AMR_1 Robot {
+  translation -8.2 10 0.16
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.82 0.08 0.08
+        roughness 0.45
+      }
+      geometry Box {
+        size 0.9 0.64 0.2
+      }
+    }
+    Pose {
+      translation 0 0 0.13
+      children [
+        Shape {
+          appearance PBRAppearance {
+            baseColor 0.92 0.92 0.92
+          }
+          geometry Box {
+            size 0.48 0.38 0.08
+          }
+        }
+      ]
+    }
+    Pose {
+      translation 0.43 0 0
+      children [
+        Shape {
+          appearance PBRAppearance {
+            baseColor 0.03 0.03 0.03
+          }
+          geometry Cylinder {
+            height 0.1
+            radius 0.16
+          }
+        }
+      ]
+    }
+    Pose {
+      translation -0.43 0 0
+      children [
+        Shape {
+          appearance PBRAppearance {
+            baseColor 0.03 0.03 0.03
+          }
+          geometry Cylinder {
+            height 0.1
+            radius 0.16
+          }
+        }
+      ]
+    }
+    GPS {
+    }
+    Compass {
+    }
+    DistanceSensor {
+      translation 0 0.38 0.1
+      rotation 0 0 1 1.570796
+      name "tof_front"
+      lookupTable [
+        0 0 0
+        3 3 0
+      ]
+      type "laser"
+    }
+  ]
+  name "AMR_1"
+  controller "amr_controller"
+  supervisor TRUE
+}
+DEF AMR_2 Robot {
+  translation -6.9 10 0.16
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.06 0.35 0.85
+        roughness 0.45
+      }
+      geometry Box {
+        size 0.9 0.64 0.2
+      }
+    }
+    Pose {
+      translation 0 0 0.13
+      children [
+        Shape {
+          appearance PBRAppearance {
+            baseColor 0.92 0.92 0.92
+          }
+          geometry Box {
+            size 0.48 0.38 0.08
+          }
+        }
+      ]
+    }
+    Pose {
+      translation 0.43 0 0
+      children [
+        Shape {
+          appearance PBRAppearance {
+            baseColor 0.03 0.03 0.03
+          }
+          geometry Cylinder {
+            height 0.1
+            radius 0.16
+          }
+        }
+      ]
+    }
+    Pose {
+      translation -0.43 0 0
+      children [
+        Shape {
+          appearance PBRAppearance {
+            baseColor 0.03 0.03 0.03
+          }
+          geometry Cylinder {
+            height 0.1
+            radius 0.16
+          }
+        }
+      ]
+    }
+    GPS {
+    }
+    Compass {
+    }
+    DistanceSensor {
+      translation 0 0.38 0.1
+      rotation 0 0 1 1.570796
+      name "tof_front"
+      lookupTable [
+        0 0 0
+        3 3 0
+      ]
+      type "laser"
+    }
+  ]
+  name "AMR_2"
+  controller "amr_controller"
+  supervisor TRUE
+}
+DEF AMR_3 Robot {
+  translation -5.6 10 0.16
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.08 0.62 0.22
+        roughness 0.45
+      }
+      geometry Box {
+        size 0.9 0.64 0.2
+      }
+    }
+    Pose {
+      translation 0 0 0.13
+      children [
+        Shape {
+          appearance PBRAppearance {
+            baseColor 0.92 0.92 0.92
+          }
+          geometry Box {
+            size 0.48 0.38 0.08
+          }
+        }
+      ]
+    }
+    Pose {
+      translation 0.43 0 0
+      children [
+        Shape {
+          appearance PBRAppearance {
+            baseColor 0.03 0.03 0.03
+          }
+          geometry Cylinder {
+            height 0.1
+            radius 0.16
+          }
+        }
+      ]
+    }
+    Pose {
+      translation -0.43 0 0
+      children [
+        Shape {
+          appearance PBRAppearance {
+            baseColor 0.03 0.03 0.03
+          }
+          geometry Cylinder {
+            height 0.1
+            radius 0.16
+          }
+        }
+      ]
+    }
+    GPS {
+    }
+    Compass {
+    }
+    DistanceSensor {
+      translation 0 0.38 0.1
+      rotation 0 0 1 1.570796
+      name "tof_front"
+      lookupTable [
+        0 0 0
+        3 3 0
+      ]
+      type "laser"
+    }
+  ]
+  name "AMR_3"
+  controller "amr_controller"
+  supervisor TRUE
+}
+Robot {
+  name "PLC_BRAIN"
+  controller "plc_brain"
+  supervisor TRUE
+}
