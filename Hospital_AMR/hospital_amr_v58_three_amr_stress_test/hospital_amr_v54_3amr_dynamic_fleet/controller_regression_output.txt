@@ -1,6 +1,0 @@
-LONG_SEGMENT_ALIAS_REGRESSION PASS: direct stuck->goal correctly blocked
-DOORWAY REGRESSION PASS: stuck= (1.19, -8.04) target= (1.428, -8.508) mode= LOOKAHEAD
-Planner path: [(1.19, -8.04), (1.4499999999999993, -8.55), (2.45, -9.0)]
-RETURN REGRESSION PASS: [(2.45, -9.0), (0.8499999999999996, -7.95), (-8.2, 10.0)] length= 22.016
-ALL 18 DISPATCH/RETURN MAP CHECKS PASS
-MOTION_STEP_REGRESSION PASS: reached ICU dock from stuck pose in 65 steps

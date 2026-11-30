@@ -1,5 +1,0 @@
-V55: 3-AMR universal fleet supervisory interlocks.
-- One AMR per department at a time; same-destination jobs queue until the current AMR returns.
-- One-by-one depot launch; next AMR waits until previous launch clears y < 7.0.
-- No world geometry changes.
-- Existing dynamic AMR clearance/right-of-way retained.

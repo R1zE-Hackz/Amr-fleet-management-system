@@ -1,7 +1,0 @@
-V38 notes: return path and fleet scheduler
-- Uses safe arc-length lookahead so the controller never cuts across a path corner.
-- Multiple queued jobs per pair.
-- Lead/Lag failover based on battery availability.
-- Payload kg and load factor are included in dispatch/state telemetry.
-- Charging is simulated at each AMR's home pad.
-- Corridor interlocking and ladder logic intentionally remain for the next milestone.
