@@ -1,0 +1,12 @@
+V54 - 3-AMR Universal Fleet
+
+- Rebased from V40 original room/world geometry.
+- Only AMR_1, AMR_2, AMR_3 remain; standby B robots removed.
+- Any robot can execute any ICU, Ward, or Pathology job.
+- FIFO job queue with explicit destination; no tier-to-robot mapping and no pair failover.
+- Battery/load telemetry and automatic recharge.
+- If one AMR is charging, the other two remain eligible for work.
+- Low-battery unfinished jobs are requeued after the robot returns home.
+- Dynamic AMR clearance remains active.
+- No changes to hospital floor, corridors, department geometry, or control-room walls.
+- External custom jobs: runtime/job_requests/*.json with id, destination, payload_kg, payload.

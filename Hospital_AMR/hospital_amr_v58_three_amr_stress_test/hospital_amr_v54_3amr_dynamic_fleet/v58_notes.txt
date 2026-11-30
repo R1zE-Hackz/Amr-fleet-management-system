@@ -1,0 +1,9 @@
+V58 THREE-AMR STRESS TEST
+
+Initial simultaneous missions:
+- AMR_1 -> WARD_DOCK
+- AMR_2 -> PATH_DOCK
+- AMR_3 -> ICU_DOCK -> pickup -> PATH_DOCK -> home
+
+Additional FIFO jobs are queued for ICU, Ward and Pathology to test department locking and robot reuse.
+The existing launch gate still forces the three depot departures to occur one at a time.
